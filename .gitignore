@@ -1,0 +1,16 @@
+node_modules/
+dist/
+
+*.tsbuildinfo
+*.log
+
+# Student records and secrets must never be committed
+*.dump
+.env
+.env.*
+!.env.example
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
